@@ -1,4 +1,4 @@
-// Site configuration. Edit this file for your deployment.
+// Site configuration. Edit this file for your deployment. 
 export const config = {
     // OAuth 2 client ID of an application registered at
     // https://www.openstreetmap.org/oauth2/applications
