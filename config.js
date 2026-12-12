@@ -7,10 +7,10 @@ export const config = {
     //   - Permissions: read_prefs, write_api
     // A client ID is not a secret. Leave empty to disable login and uploading;
     // loading, editing and downloading .osc files still work.
-    osmClientId: "bDL9SsDUsL-TUsQxvBqbn0hfOdEFF1Ku-3OEeiky2Xg",
+    osmClientId: "OQ1Qlx0ajFcEzmZBV0fDES80v3BvZMAFdlBYxgqrWeQ",
 
     // Used until the visitor sets their own in Settings. Tried in order.
-    defaultOverpassUrls: ["https://overpass-api.de/api/interpreter"],
+    defaultOverpassUrls: ["https://overpass.private.coffee/api/interpreter"],
 
     // Postpass interpreter, used when the visitor picks Postpass under
     // "Download from" in Settings, until they set their own there.
@@ -18,5 +18,5 @@ export const config = {
 
     // Link to the source code of this deployment (the licence, AGPL-3.0, asks
     // for one) and where to send bug reports. Leave empty to hide the links.
-    repositoryUrl: "https://github.com/watmildon/humPTy-osm",
+    repositoryUrl: "https://github.com/cswilson252/humPTy-osm",
 }
